@@ -22,7 +22,7 @@ Switching appliances manually is inconvenient, especially for elderly people. Th
 5. The relay turns the connected appliance ON or OFF.
 
 ## Simulation / Hardware
-- Tinkercad Circuit: [Click here to view](
+- Tinkercad Circuit: [Click here to view](<img src="Screenshot%20(12).png="Schematic" width="700">)
 
 ## Circuit Diagram
 ![Circuit](https://www.tinkercad.com/things/0ln7JTT4huD-home-automation-with-bluetooth)
