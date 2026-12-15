@@ -22,10 +22,10 @@ Switching appliances manually is inconvenient, especially for elderly people. Th
 5. The relay turns the connected appliance ON or OFF.
 
 ## Simulation / Hardware
-- Tinkercad Circuit: [Click here to view](https://www.tinkercad.com/things/0ln7JTT4huD-home-automation-with-bluetooth)
+- Tinkercad Circuit: [Click here to view]()
 
 ## Circuit Diagram
-![Circuit](PASTE-IMAGE-FILE-NAME-HERE)
+![Circuit](https://www.tinkercad.com/things/0ln7JTT4huD-home-automation-with-bluetooth)
 
 ## Code
 The Arduino code is in [home_automation.ino](home_automation.ino).
